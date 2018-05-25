@@ -4,15 +4,15 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 # Klient Optitrack
 * funcjonalność1 + opis
 * funcjonalność2 + opis
-#Panel sterujący i wizualizacjia
+# Panel sterujący i wizualizacjia
 * funcjonalność1 + opis
 * funcjonalność2 + opis
 
-#Optitrack2UR3
+# Optitrack2UR3
 * funcjonalność1 + opis
 * funcjonalność2 + opis
 
-#TextToUr3
+# TextToUR3
 * funcjonalność1 + opis
 * funcjonalność2 + opis
 
