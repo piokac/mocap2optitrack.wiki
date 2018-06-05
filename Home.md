@@ -4,9 +4,11 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 # Klient Optitrack
 * funcjonalność1 + opis
 * funcjonalność2 + opis
+
 # Panel sterujący i wizualizacjia
 * funcjonalność1 + opis
-* funcjonalność2 + opis
+* Wizualizacja stanu robota
+** wymaga danych o połozeniu TCP robota [Moduł UR3CPP]
 
 # Optitrack2UR3
 * funcjonalność1 + opis
