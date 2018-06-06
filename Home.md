@@ -8,7 +8,7 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 # Panel sterujący i wizualizacjia
 * funcjonalność1 + opis
 * Wizualizacja stanu robota
-*>  wymaga danych o połozeniu TCP robota [Moduł UR3CPP]
+>  wymaga danych o połozeniu TCP robota [Moduł UR3CPP]
 
 # Optitrack2UR3
 * funcjonalność1 + opis
