@@ -2,8 +2,18 @@
 Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł będzie z danej funkcjonalności korzystał
 
 # Klient Optitrack
-* funcjonalność1 + opis
-* funcjonalność2 + opis
+*1) Aplikacja wyszukuje dostępne serwery
+*2) Podać parametry połączenia z serwerem:
+*connectionType
+*serverCommandPort
+*serverDataPort
+*serverAddress
+*localAddress
+*multicastAddress
+*3) Jeśli udało się połączyć z serwerem, połącz się z Motive:
+*Aplikacja ustala jaki jest typ (MarkerSet,RigidBody,Skeleton,ForcePlate,Device)
+*4) Pobierać dane z DataHandler():
+*współrzędne x,y,z oraz qx,qy,qz,qw
 
 # Panel sterujący i wizualizacjia
 ### Łączenie Optitrac i UR3:
