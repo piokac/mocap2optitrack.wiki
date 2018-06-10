@@ -24,7 +24,7 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 * funcjonalność2 + opis
 
 # TextToUR3
-* wymaga danych kalbracyjnych[Optitrack2UR3]
+* wymaga danych kalibracyjnych[Optitrack2UR3]
 * Obsługa wizarda do komunikacji z modułem wizualizacji stanu robota [Wizualizacja]
 *przekazanie do UR3 konkretnych komend ruchowych [UR3]
 
