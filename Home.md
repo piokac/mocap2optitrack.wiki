@@ -4,8 +4,8 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 # Klient Optitrack
 * 1 Aplikacja wyszukuje dostępne serwery
 * 2 Podać parametry połączenia z serwerem:
-* connectionType
-* serverCommandPort
+\n connectionType
+\n serverCommandPort
 * serverDataPort
 * serverAddress
 * localAddress
