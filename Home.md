@@ -3,13 +3,7 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 
 # Klient Optitrack
 * 1 Aplikacja wyszukuje dostępne serwery
-* 2 Podać parametry połączenia z serwerem:
-\n connectionType
-\n serverCommandPort
-* serverDataPort
-* serverAddress
-* localAddress
-* multicastAddress
+* 2 Podać parametry połączenia z serwerem: (connectionType, serverCommandPort, serverDataPort, serverAddress, localAddress, multicastAddress)
 * 3 Jeśli udało się połączyć z serwerem, połącz się z Motive:
 * Aplikacja ustala jaki jest typ (MarkerSet,RigidBody,Skeleton,ForcePlate,Device)
 * 4 Pobierać dane z DataHandler():
