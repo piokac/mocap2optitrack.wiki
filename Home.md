@@ -10,10 +10,10 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 * współrzędne x,y,z oraz qx,qy,qz,qw
 
 # Panel sterujący i wizualizacjia
-### Łączenie Optitrac i UR3:
+## Łączenie Optitrac i UR3:
 * wymaga ip optitrac[Moduł optitrac]
 * wymaga ip UR3[Moduł UR3CPP]
-### Wizualizacja stanu robota:
+## Wizualizacja stanu robota:
 * wymaga danych o połozeniu TCP robota [Moduł UR3CPP]
 * wymaga danych o położeniu markera[Moduł Optitrac]
 
