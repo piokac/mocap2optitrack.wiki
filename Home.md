@@ -9,11 +9,15 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 * 4 Pobierać dane z DataHandler():
 * współrzędne x,y,z oraz qx,qy,qz,qw
 
-# Panel sterujący i wizualizacjia
-## Łączenie Optitrac i UR3:
+# Panel sterujący i wizualizacja
+## Umożliwianie poszczególnym modułom kalibracje i połączenie przez aplikację
+### Łączenie Optitrac i UR3:
 * wymaga ip optitrac[Moduł optitrac]
 * wymaga ip UR3[Moduł UR3CPP]
+### Po wciśnięciu przycisku KALIBRUJ"nazwa modułu" wyświetla okno dialogowe i pobiera potrzebne dane
+* informacje o danych wymaganych przez moduły[Optitrac],[Text2UR3]
 ## Wizualizacja stanu robota:
+### Wyświetlanie położenia ramienia i markera: 
 * wymaga danych o połozeniu TCP robota [Moduł UR3CPP]
 * wymaga danych o położeniu markera[Moduł Optitrac]
 
