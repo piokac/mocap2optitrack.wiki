@@ -35,8 +35,8 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 ##1.Kalibracja Modułu
 
 *Nauka UR3, jakie współrzędne x,y,z reprezentują dane punkty na klawiaturze
-
 *Nauka UR3, jakie przesunięcie w współrzędnych globalnych  reprezentuje konkretny przeskok pomiędzy przyciskami na klawiaturze
+
 
 ##2.Działanie operacyjne systemu
 
