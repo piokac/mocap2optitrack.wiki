@@ -32,13 +32,13 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 * Przekazanie do modułu wizualizacji danych o współrzędnych, tekście, który tworzy UR3
 * przekazanie do UR3 konkretnych komend ruchowych(rozwinięcie w #2.) [UR3]
 
-##1.Kalibracja Modułu
+## 1.Kalibracja Modułu
 
 * Nauka UR3, jakie współrzędne x,y,z reprezentują dane punkty na klawiaturze
 * Nauka UR3, jakie przesunięcie w współrzędnych globalnych  reprezentuje konkretny przeskok pomiędzy przyciskami na klawiaturze
 
 
-##2.Działanie operacyjne systemu
+## 2.Działanie operacyjne systemu
 
 * Użytkownik wprowadza dane do okna dialogowego, jaki jest ciąg znaków, który powinien odtworzyć na klawiaturze [moduł wizualizacji]
 * tekst wysyłany jest do modułu Text2UR3
