@@ -14,7 +14,7 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 ### Łączenie Optitrac i UR3:
 * wymaga ip optitrac[Moduł optitrac]
 * wymaga ip UR3[Moduł UR3CPP]
-### Po wciśnięciu przycisku KALIBRUJ"nazwa modułu" wyświetla okno dialogowe i pobiera potrzebne dane a potem wysyła ramkę z danymi do Optitrac2UR3
+### Po wciśnięciu przycisku KALIBRUJ"nazwa modułu" wyświetla okno dialogowe i pobiera potrzebne dane a potem wysyła ramkę z danymi do poszczególnych modułów
 * informacje o danych wymaganych przez moduły[Optitrac],[Text2UR3]
 ## Wizualizacja stanu robota:
 ### Wyświetlanie położenia ramienia i markera: 
