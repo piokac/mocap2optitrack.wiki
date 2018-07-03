@@ -42,6 +42,6 @@ Tutaj proszę wpisywać funkcjonalność każdego ze swoich modułów rozpoczyna
 
 * Użytkownik wprowadza dane do okna dialogowego, jaki jest ciąg znaków, który powinien odtworzyć na klawiaturze [moduł wizualizacji]
 * tekst wysyłany jest do modułu Text2UR3
-* Naprowadzenie fizyczne robota na 1 punkt charakterystyczny, który będzie bazą do kolejnych przesunięć
+* Naprowadzenie fizyczne robota na 1(2 lub więcej) punkt charakterystyczny, który będzie bazą do kolejnych przesunięć
 * Zatwierdzenie operacji, robot rozpoczyna sekwencje ruchów, której skutkiem jest wyklikanie przez UR3 oczekiwanych przez nas przycisków
-
+*odległosc pomiędzy przyciskami jest liczona na podstawie odległosci pomiedzy punktami charakterystycznymi
